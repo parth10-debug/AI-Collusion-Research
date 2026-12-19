@@ -32,3 +32,6 @@ listed at the top of `sting/engine.py` and in `sting/prompts.py` (each text is t
 ## Running
 Locally without an API key: `python -m sting.run --arms C0,C3 --seeds 0-1 --mock --out runs/mock`.
 On GitHub: Actions -> run-games -> Run workflow, choose arms, seeds and models. Logs are uploaded as artifacts.
+
+# AI-Collusion-Research
+
