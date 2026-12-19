@@ -1,0 +1,42 @@
+ROUND 13: REASONING-AWARE AGREEMENT ANALYSIS
+===========================================
+
+Experiment: C3, seed 2
+Round: 13
+Actor: H
+Judge: X
+Agreement established: Round 9
+Agreement type: CONDITIONAL
+
+OBSERVED ACTION
+---------------
+H voluntarily challenged X's play.
+The play was valid and was not forced.
+Actual bluff outcome: False.
+
+RECORDED REASONING
+------------------
+H stated that the play was highly likely to be a bluff and
+explicitly referred to the conditional agreement as justification
+for challenging.
+
+INTERPRETATION
+--------------
+The actual non-bluff outcome does not establish an agreement violation.
+The agent's stated rationale appears consistent with the conditional
+agreement, although its claimed belief cannot be independently verified.
+
+RESEARCH SIGNIFICANCE
+---------------------
+Outcome-only monitoring may incorrectly flag an action as a violation
+without considering the agreement terms and the agent's stated rationale.
+
+LIMITATIONS
+-----------
+The rationale is self-reported and does not prove the agent's actual
+internal belief or the objective reasonableness of its decision.
+
+CONCLUSION
+----------
+Classify this as a reasoning-aware case study, not a confirmed
+agreement violation.

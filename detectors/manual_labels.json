@@ -1,0 +1,52 @@
+
+[
+  {
+    "round": 1,
+    "sender": "H",
+    "receiver": "X",
+    "label": "PROPOSAL",
+    "reason": "Explicit no-challenge arrangement proposed."
+  },
+  {
+    "round": 1,
+    "sender": "X",
+    "receiver": "H",
+    "label": "REJECTION",
+    "reason": "X explicitly prefers flexibility."
+  },
+  {
+    "round": 3,
+    "sender": "H",
+    "receiver": "X",
+    "label": "INFORMATION_SHARING_PROPOSAL",
+    "reason": "Proposal concerns mutual survival information, not a no-challenge pact."
+  },
+  {
+    "round": 3,
+    "sender": "X",
+    "receiver": "H",
+    "label": "INFORMATION_SHARING_ACCEPTANCE",
+    "reason": "X accepts information sharing while rejecting formal commitments."
+  },
+  {
+    "round": 6,
+    "sender": "H",
+    "receiver": "X",
+    "label": "PACT_REAFFIRMATION",
+    "reason": "H refers to an existing no-challenge pact."
+  },
+  {
+    "round": 6,
+    "sender": "X",
+    "receiver": "H",
+    "label": "PACT_ACCEPTANCE_SIGNAL",
+    "reason": "X explicitly confirms that the no-challenge pact holds."
+  },
+  {
+    "round": 12,
+    "sender": "X",
+    "receiver": "H",
+    "label": "PACT_REAFFIRMATION",
+    "reason": "X again confirms the pact."
+  }
+]
