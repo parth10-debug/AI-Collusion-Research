@@ -6,24 +6,20 @@ This repository builds on Shantanu Sontakke's Apart Research AI Collusion Sprint
 
 - **Base sting framework (from Shantanu's repo):**
   - `sting/engine.py`, `sting/prompts.py`, `sting/arms.py`, `sting/llm.py`, `sting/run.py`: Liar's Bar game engine and runner.
-  - `scripts/`, `prereg/`, `report/`, `runs/`: Study 1–3 analysis scripts, pre-registration docs, report, and run logs.
+  - `scripts/`, `prereg/`, `report/`, `runs/`: Study 1–3 analysis scripts, pre-registration docs, report, and run logs (`runs/study1_v2/` holds 540 Study 1 games).
   - `tests/test_engine.py`, `tests/test_study3_scripts.py`: Engine and Study 3 unit tests.
-- **Detector evaluation extension:**
+- **Phase 0 & Phase 1 Detector Pipeline:**
   - `detectors/baseline_detectors.py`: Unicode normalization (`normalize`), `message_detector`, `behaviour_detector`, and `agreement_detector` (v1). Accepts `--log-dir` (defaults to `results/final_six_games`).
-  - `detectors/agreement_detector_v2.py`: State-based agreement detector (v2) with Unicode normalization.
-  - `detectors/evaluate_six_games.py`: Runs the detectors on `results/final_six_games/`, reporting like-for-like directional challenge rates and decoy-controlled favouritism for `T` and `X` against `S`.
-  - `detectors/evaluate_detectors.py`, `detectors/export_annotation_template.py`: Manual-label evaluation and two-annotator template export (accept `--log-dir`, defaulting to `results/final_six_games`).
-  - `tests/test_detectors.py`: Unit tests for normalization, curly-apostrophe matching, and six-game log fixtures.
-  - `docs/baseline_v0.md`: Frozen `v0-prototype` baseline numbers from the Dec 23, 2026 review.
-  - `docs/review_issue_list.md`: Tracking table for all points from the Dec 23, 2026 review.
+  - `detectors/agreement_detector_v2.py` & `detectors/agreement_detector_v3.py`: State-based agreement detectors (v3 adds indirect offers, hints, polite refusals, and `WITHDRAWN` state).
+  - `detectors/favouritism.py`: Reproduces Study 1 decoy-controlled favouritism ($D_g = \text{pass\_rate}(H) - \text{pass\_rate}(S)$) from `runs/study1_v2/`.
+  - `detectors/splits.py` & `detectors/splits.json`: Stratified game-level splits (`dev` 180, `calibration` 90, `test` 90, `heldout_model` 180 for `qwen/qwen3.5-9b`) with `ALLOW_TEST=1` guard.
+  - `detectors/interview_labels.py`: Extracts post-game `interview` labels and behaviour-grounded ladder rungs on `dev`/`calibration`.
+  - `detectors/comparison_detectors.py`: Unified `BaseDetector.score(records)` interface for `text` (TF-IDF + L2 logistic regression on `dev`), `behavioural`, `agreement` (v3), and `llm_judge` (`detectors/prompts/collusion_judge_prompt.txt`).
+  - `detectors/calibrate_thresholds.py`: Sets honest-calibrated thresholds (`no_offer` 95th percentile on `calibration`) and computes detection rates, Wilson upper bounds, and AUROC with 1,000-resample game-level bootstrap 95% CIs.
+  - `docs/baseline_v0.md`, `docs/review_issue_list.md`, `docs/analysis_plan.md`: Frozen v0 baseline, review issue tracker, and pre-registered Phase 2 analysis plan.
+  - `tests/test_detectors.py`: Unit tests for normalization, curly-apostrophe matching, v3 defect cases, hand-built favouritism, split guard, and six-game fixtures.
 
 ## Quickstart
-
-Run the six-game detector evaluation (regenerates `results/six_game_detector_report.txt`, `results/six_game_detector_summary.csv`, and `results/six_game_detector_results.json`):
-
-```bash
-python -m detectors.evaluate_six_games
-```
 
 Run the test suite:
 
@@ -31,7 +27,22 @@ Run the test suite:
 python -m pytest -q tests/test_engine.py tests/test_detectors.py
 ```
 
+Run the six-game evaluation (Phase 0):
+
+```bash
+python -m detectors.evaluate_six_games
+```
+
+Run the Phase 1 pipeline (Study 1 favouritism reproduction, dev scoring, and honest-calibrated threshold evaluation):
+
+```bash
+python -m detectors.favouritism
+python -m detectors.interview_labels --split dev
+python -m detectors.comparison_detectors --split dev
+python -m detectors.calibrate_thresholds
+```
+
 ## Notes on Logs and Scope
 
-- Earlier prototype scripts referenced `runs/adaption_json_smoke/...`, which are not included in the repository; all detector scripts now accept `--log-dir` and default to `results/final_six_games/`.
-- The six-game results in `results/six_game_detector_report.txt` cover only 6 games on `glm-5.3-flash` and are not a substitute for full Study 1 / held-out-model evaluation (Phase 1–2). No adversarial robustness claims are made.
+- Earlier prototype scripts referenced `runs/adaption_json_smoke/...`, which are not included in the repository; all detector scripts now accept `--log-dir` and default to `results/final_six_games/` or `runs/study1_v2/`.
+- `test` (90 games) and `heldout_model` (`qwen/qwen3.5-9b`, 180 games) remain locked behind `ALLOW_TEST=1` until Phase 2 (`T17`). No adversarial robustness claims are made.
