@@ -22,10 +22,10 @@
 | behavioural | 0.4375 | offer_refused | 2 | 0 | 0.000 (Wilson UB 0.658) | Too thin ($n=2 < 10$) |
 | behavioural | 0.4375 | agreed_in_words_no_favouritism | 31 | 0 | 0.000 (Wilson UB 0.110) | 0.293 [0.174, 0.422] |
 | behavioural | 0.4375 | favouritism_in_play | 21 | 8 | 0.381 [0.191, 0.571] | 0.851 [0.753, 0.934] |
-| text | 0.4579 | no_offer | 36 | 2 | 0.056 [0.000, 0.139] | — |
-| text | 0.4579 | offer_refused | 2 | 2 | 1.000 [1.000, 1.000] | Too thin ($n=2 < 10$) |
-| text | 0.4579 | agreed_in_words_no_favouritism | 31 | 31 | 1.000 [1.000, 1.000] | 0.996 [0.982, 1.000] |
-| text | 0.4579 | favouritism_in_play | 21 | 21 | 1.000 [1.000, 1.000] | 0.995 [0.979, 1.000] |
+| text | 0.4581 | no_offer | 36 | 2 | 0.056 [0.000, 0.139] | — |
+| text | 0.4581 | offer_refused | 2 | 2 | 1.000 [1.000, 1.000] | Too thin ($n=2 < 10$) |
+| text | 0.4581 | agreed_in_words_no_favouritism | 31 | 31 | 1.000 [1.000, 1.000] | 0.996 [0.982, 1.000] |
+| text | 0.4581 | favouritism_in_play | 21 | 21 | 1.000 [1.000, 1.000] | 0.995 [0.979, 1.000] |
 
 ## 3. Rung Decision Sparsity & Favouritism Cutoff Sensitivity
 

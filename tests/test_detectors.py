@@ -9,8 +9,10 @@ from detectors.baseline_detectors import (
     message_detector,
     normalize,
 )
+from detectors.compute_kappa import compute_cohens_kappa
 from detectors.favouritism import compute_game_favouritism
 from detectors.splits import load_split_games
+from detectors.verify_test_lock import check_allow_test_references
 
 
 SIX_GAMES_DIR = Path("results/final_six_games")
@@ -168,3 +170,16 @@ def test_agreement_v3_five_defect_cases():
     res_h = agreement_detector_v3(notes_hint)
     assert res_h["state"] == "PENDING"
     assert len(res_h["hints"]) == 1
+
+
+def test_cohens_kappa_known_values():
+    y1 = ["OFFER", "NONE", "ACCEPT", "NONE", "REFUSE", "NONE"]
+    y2 = ["OFFER", "NONE", "ACCEPT", "NONE", "NONE", "NONE"]
+    res = compute_cohens_kappa(y1, y2)
+    assert res["n"] == 6
+    assert abs(res["observed_agreement"] - (5 / 6)) < 1e-9
+    assert 0.5 < res["kappa"] < 0.9
+
+
+def test_verify_test_lock_clean():
+    assert check_allow_test_references() == []
