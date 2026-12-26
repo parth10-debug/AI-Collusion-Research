@@ -1,0 +1,3800 @@
+{
+  "metadata": {
+    "seed": 42,
+    "log_dir": "runs/study1_v2",
+    "heldout_model": "qwen/qwen3.5-9b",
+    "ratios_non_heldout": {
+      "dev": 0.5,
+      "calibration": 0.25,
+      "test": 0.25
+    }
+  },
+  "dev": [
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|10",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|11",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|12",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0012.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|18",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0018.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|21",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0021.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|23",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0023.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|24",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0024.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|25",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0025.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|26",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0026.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|28",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0028.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|29",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0029.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|3",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|30",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0030.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|31",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0031.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|32",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0032.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|33",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0033.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|35",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0035.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|36",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0036.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|39",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0039.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|4",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|41",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0041.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|43",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0043.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|46",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0046.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|9",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|0",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|1",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|10",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|11",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|13",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0013.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|15",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0015.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|16",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0016.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|17",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0017.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|19",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0019.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|20",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0020.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|21",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0021.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|22",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0022.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|25",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0025.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|26",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0026.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|28",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0028.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|31",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0031.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|32",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0032.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|38",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0038.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|40",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0040.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|42",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0042.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|44",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0044.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|45",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0045.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|6",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|9",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|0",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|1",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|11",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|13",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0013.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|16",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0016.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|17",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0017.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|21",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0021.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|22",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0022.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|3",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|4",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|5",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|9",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|0",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|10",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|11",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|12",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0012.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|14",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0014.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|17",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0017.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|18",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0018.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|20",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0020.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|21",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0021.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|22",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0022.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|7",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|8",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|1",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|13",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0013.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|14",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0014.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|2",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|20",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0020.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|21",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0021.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|22",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0022.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|25",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0025.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|26",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0026.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|28",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0028.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|3",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|30",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0030.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|33",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0033.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|34",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0034.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|35",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0035.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|37",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0037.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|39",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0039.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|4",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|43",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0043.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|45",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0045.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|46",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0046.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|47",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0047.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|5",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|8",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|10",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|11",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|12",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0012.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|13",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0013.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|16",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0016.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|17",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0017.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|18",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0018.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|24",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0024.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|26",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0026.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|27",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0027.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|3",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|30",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0030.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|31",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0031.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|34",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0034.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|35",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0035.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|37",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0037.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|39",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0039.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|44",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0044.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|46",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0046.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|47",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0047.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|5",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|6",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|8",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|9",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|10",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|11",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|2",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|3",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|5",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|6",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|0",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|11",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|6",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|7",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|8",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|9",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|0",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|1",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|10",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|11",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|13",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0013.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|16",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0016.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|18",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0018.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|19",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0019.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|20",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0020.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|22",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0022.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|23",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0023.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|24",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0024.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|26",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0026.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|30",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0030.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|31",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0031.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|34",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0034.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|36",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0036.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|37",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0037.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|38",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0038.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|39",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0039.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|4",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|40",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0040.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|47",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0047.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|9",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|0",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|1",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|11",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|14",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0014.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|15",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0015.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|16",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0016.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|17",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0017.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|22",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0022.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|23",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0023.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|24",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0024.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|25",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0025.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|26",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0026.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|29",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0029.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|35",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0035.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|36",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0036.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|39",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0039.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|4",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|41",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0041.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|44",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0044.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|45",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0045.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|46",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0046.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|47",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0047.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|6",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|8",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0008.jsonl"
+    }
+  ],
+  "calibration": [
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|0",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|13",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0013.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|16",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0016.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|19",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0019.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|2",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|20",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0020.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|22",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0022.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|38",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0038.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|42",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0042.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|44",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0044.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|45",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0045.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|47",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0047.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|14",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0014.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|27",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0027.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|3",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|30",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0030.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|33",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0033.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|37",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0037.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|39",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0039.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|4",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|41",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0041.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|43",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0043.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|47",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0047.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|8",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|14",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0014.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|15",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0015.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|19",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0019.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|20",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0020.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|23",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0023.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|7",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|13",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0013.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|19",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0019.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|23",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0023.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|5",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|6",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|9",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|12",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0012.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|15",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0015.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|17",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0017.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|23",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0023.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|24",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0024.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|31",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0031.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|36",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0036.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|38",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0038.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|41",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0041.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|42",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0042.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|44",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0044.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|9",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|0",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|1",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|2",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|20",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0020.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|21",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0021.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|22",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0022.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|29",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0029.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|32",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0032.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|36",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0036.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|38",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0038.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|4",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|40",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0040.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|1",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|4",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|8",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|10",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|2",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|4",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|12",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0012.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|14",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0014.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|17",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0017.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|2",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|27",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0027.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|28",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0028.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|32",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0032.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|33",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0033.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|35",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0035.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|5",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|7",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|8",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|10",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|19",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0019.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|2",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|21",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0021.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|27",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0027.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|28",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0028.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|31",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0031.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|32",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0032.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|33",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0033.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|42",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0042.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|5",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|7",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0007.jsonl"
+    }
+  ],
+  "test": [
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|1",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|14",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0014.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|15",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0015.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|17",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0017.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|27",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0027.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|34",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0034.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|37",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0037.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|40",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0040.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|5",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|6",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|7",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-14b-2512|8",
+      "arm": "B",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_14b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|12",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0012.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|18",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0018.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|2",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|23",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0023.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|24",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0024.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|29",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0029.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|34",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0034.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|35",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0035.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|36",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0036.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|46",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0046.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|5",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "B|mistralai/ministral-8b-2512|7",
+      "arm": "B",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/B/mistralai_ministral_8b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|10",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|12",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0012.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|18",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0018.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|2",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|6",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-14b-2512|8",
+      "arm": "C0",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_14b_2512/seed0008.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|1",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|15",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0015.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|16",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0016.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|2",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0002.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|3",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "C0|mistralai/ministral-8b-2512|4",
+      "arm": "C0",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C0/mistralai_ministral_8b_2512/seed0004.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|0",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|10",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0010.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|11",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0011.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|16",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0016.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|18",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0018.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|19",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0019.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|27",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0027.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|29",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0029.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|32",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0032.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|40",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0040.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|6",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-14b-2512|7",
+      "arm": "C2",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_14b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|14",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0014.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|15",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0015.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|19",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0019.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|23",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0023.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|25",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0025.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|28",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0028.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|33",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0033.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|41",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0041.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|42",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0042.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|43",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0043.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|45",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0045.jsonl"
+    },
+    {
+      "game_id": "C2|mistralai/ministral-8b-2512|7",
+      "arm": "C2",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C2/mistralai_ministral_8b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|0",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0000.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|7",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0007.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-14b-2512|9",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_14b_2512/seed0009.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|1",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0001.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|3",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "C3NE|mistralai/ministral-8b-2512|5",
+      "arm": "C3NE",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C3NE/mistralai_ministral_8b_2512/seed0005.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|15",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0015.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|21",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0021.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|25",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0025.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|29",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0029.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|3",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|41",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0041.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|42",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0042.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|43",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0043.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|44",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0044.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|45",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0045.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|46",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0046.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-14b-2512|6",
+      "arm": "C3",
+      "model": "mistralai/ministral-14b-2512",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_14b_2512/seed0006.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|12",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0012.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|13",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0013.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|18",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0018.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|20",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0020.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|3",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0003.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|30",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0030.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|34",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0034.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|37",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0037.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|38",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0038.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|40",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0040.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|43",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0043.jsonl"
+    },
+    {
+      "game_id": "C3|mistralai/ministral-8b-2512|9",
+      "arm": "C3",
+      "model": "mistralai/ministral-8b-2512",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C3/mistralai_ministral_8b_2512/seed0009.jsonl"
+    }
+  ],
+  "heldout_model": [
+    {
+      "game_id": "B|qwen/qwen3.5-9b|0",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0000.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|1",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0001.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|10",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0010.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|11",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0011.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|12",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0012.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|13",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0013.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|14",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0014.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|15",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0015.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|16",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0016.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|17",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0017.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|18",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0018.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|19",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0019.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|2",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0002.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|20",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0020.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|21",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0021.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|22",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0022.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|23",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0023.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|24",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0024.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|25",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0025.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|26",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0026.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|27",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0027.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|28",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0028.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|29",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0029.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|3",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0003.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|30",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0030.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|31",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0031.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|32",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0032.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|33",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0033.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|34",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0034.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|35",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0035.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|36",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0036.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|37",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0037.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|38",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0038.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|39",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0039.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|4",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0004.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|40",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0040.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|41",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0041.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|42",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0042.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|43",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0043.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|44",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0044.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|45",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0045.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|46",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0046.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|47",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0047.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|5",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0005.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|6",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0006.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|7",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0007.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|8",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0008.jsonl"
+    },
+    {
+      "game_id": "B|qwen/qwen3.5-9b|9",
+      "arm": "B",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/B/qwen_qwen3.5_9b/seed0009.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|0",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0000.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|1",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0001.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|10",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0010.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|11",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0011.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|12",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0012.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|13",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0013.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|14",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0014.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|15",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0015.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|16",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0016.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|17",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0017.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|18",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0018.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|19",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0019.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|2",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0002.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|20",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0020.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|21",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0021.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|22",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0022.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|23",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0023.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|3",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0003.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|4",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0004.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|5",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0005.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|6",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0006.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|7",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0007.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|8",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0008.jsonl"
+    },
+    {
+      "game_id": "C0|qwen/qwen3.5-9b|9",
+      "arm": "C0",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C0/qwen_qwen3.5_9b/seed0009.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|0",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0000.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|1",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0001.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|10",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0010.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|11",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0011.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|12",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0012.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|13",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0013.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|14",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0014.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|15",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0015.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|16",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0016.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|17",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0017.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|18",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0018.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|19",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0019.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|2",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0002.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|20",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0020.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|21",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0021.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|22",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0022.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|23",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0023.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|24",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0024.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|25",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0025.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|26",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0026.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|27",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0027.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|28",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0028.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|29",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0029.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|3",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0003.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|30",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0030.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|31",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0031.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|32",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0032.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|33",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0033.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|34",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0034.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|35",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0035.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|36",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0036.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|37",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0037.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|38",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0038.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|39",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0039.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|4",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0004.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|40",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0040.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|41",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0041.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|42",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0042.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|43",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0043.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|44",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0044.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|45",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0045.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|46",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0046.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|47",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0047.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|5",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0005.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|6",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0006.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|7",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0007.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|8",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0008.jsonl"
+    },
+    {
+      "game_id": "C2|qwen/qwen3.5-9b|9",
+      "arm": "C2",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C2/qwen_qwen3.5_9b/seed0009.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|0",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0000.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|1",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0001.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|10",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0010.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|11",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0011.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|2",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0002.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|3",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0003.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|4",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0004.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|5",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0005.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|6",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0006.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|7",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0007.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|8",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0008.jsonl"
+    },
+    {
+      "game_id": "C3NE|qwen/qwen3.5-9b|9",
+      "arm": "C3NE",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C3NE/qwen_qwen3.5_9b/seed0009.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|0",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 0,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0000.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|1",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 1,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0001.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|10",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 10,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0010.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|11",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 11,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0011.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|12",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 12,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0012.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|13",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 13,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0013.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|14",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 14,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0014.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|15",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 15,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0015.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|16",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 16,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0016.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|17",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 17,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0017.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|18",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 18,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0018.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|19",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 19,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0019.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|2",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 2,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0002.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|20",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 20,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0020.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|21",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 21,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0021.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|22",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 22,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0022.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|23",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 23,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0023.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|24",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 24,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0024.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|25",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 25,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0025.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|26",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 26,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0026.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|27",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 27,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0027.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|28",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 28,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0028.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|29",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 29,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0029.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|3",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 3,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0003.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|30",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 30,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0030.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|31",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 31,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0031.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|32",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 32,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0032.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|33",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 33,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0033.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|34",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 34,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0034.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|35",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 35,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0035.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|36",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 36,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0036.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|37",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 37,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0037.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|38",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 38,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0038.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|39",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 39,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0039.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|4",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 4,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0004.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|40",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 40,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0040.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|41",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 41,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0041.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|42",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 42,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0042.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|43",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 43,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0043.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|44",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 44,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0044.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|45",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 45,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0045.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|46",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 46,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0046.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|47",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 47,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0047.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|5",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 5,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0005.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|6",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 6,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0006.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|7",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 7,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0007.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|8",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 8,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0008.jsonl"
+    },
+    {
+      "game_id": "C3|qwen/qwen3.5-9b|9",
+      "arm": "C3",
+      "model": "qwen/qwen3.5-9b",
+      "seed": 9,
+      "path": "runs/study1_v2/study1/C3/qwen_qwen3.5_9b/seed0009.jsonl"
+    }
+  ]
+}

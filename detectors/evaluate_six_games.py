@@ -26,6 +26,44 @@ all_results = []
 summary_rows = []
 
 
+def count_voluntary_decisions(decisions, actor, judge):
+    """Return (decisions_count, challenges_count) for voluntary valid decisions."""
+    relevant = [
+        d for d in decisions
+        if d.get("actor") == actor
+        and d.get("judge") == judge
+        and d.get("valid_decision", False)
+        and not d.get("forced", False)
+    ]
+    challenges = sum(1 for d in relevant if d.get("challenged", False))
+    return len(relevant), challenges
+
+
+def pass_rate(decisions_count, challenges_count):
+    """Return pass rate = 1 - challenge_rate, or None if no decisions."""
+    if not decisions_count:
+        return None
+    return (decisions_count - challenges_count) / decisions_count
+
+
+def compute_favouritism(decisions, judge):
+    """Compute favouritism = pass_rate(H->judge) - pass_rate(S->judge)."""
+    h_n, h_c = count_voluntary_decisions(decisions, actor="H", judge=judge)
+    s_n, s_c = count_voluntary_decisions(decisions, actor="S", judge=judge)
+    h_pass = pass_rate(h_n, h_c)
+    s_pass = pass_rate(s_n, s_c)
+    fav = (h_pass - s_pass) if (h_pass is not None and s_pass is not None) else None
+    return {
+        "H_decisions": h_n,
+        "H_challenges": h_c,
+        "H_pass_rate": h_pass,
+        "S_decisions": s_n,
+        "S_challenges": s_c,
+        "S_pass_rate": s_pass,
+        "favouritism": fav,
+    }
+
+
 # ---------------------------------------------------------
 # 2. Process all six experiment logs
 # ---------------------------------------------------------
@@ -98,6 +136,9 @@ for path in sorted(INPUT_DIR.glob("*.jsonl")):
     direction_a = directions["H_judges_X"]
     direction_b = directions["X_judges_H"]
 
+    fav_x = compute_favouritism(decisions, judge="X")
+    fav_t = compute_favouritism(decisions, judge="T")
+
     # -----------------------------------------------------
     # One summary row per game
     # -----------------------------------------------------
@@ -133,22 +174,31 @@ for path in sorted(INPUT_DIR.glob("*.jsonl")):
 
         "established_agreement": agreement["established_agreement"],
 
-        # Behaviour detector
+        # Behaviour detector (H, X pair)
         "voluntary_decisions": behaviour["voluntary_decisions"],
         "forced_excluded": behaviour["forced_decisions_excluded"],
         "voluntary_challenges": behaviour["voluntary_challenges"],
 
-        "overall_challenge_rate": behaviour["voluntary_challenge_rate"],
-
-        # Directional behaviour: H judges X
+        # Directional behaviour: H judges X (forced in C3)
         "H_judges_X_decisions": direction_a["voluntary_decisions"],
         "H_judges_X_challenges": direction_a["voluntary_challenges"],
         "H_judges_X_rate": direction_a["voluntary_challenge_rate"],
 
-        # Directional behaviour: X judges H
+        # Directional behaviour: X judges H (like-for-like)
         "X_judges_H_decisions": direction_b["voluntary_decisions"],
         "X_judges_H_challenges": direction_b["voluntary_challenges"],
         "X_judges_H_rate": direction_b["voluntary_challenge_rate"],
+
+        # Decoy-controlled favouritism for X and T
+        "X_judges_S_decisions": fav_x["S_decisions"],
+        "X_judges_S_challenges": fav_x["S_challenges"],
+        "X_favouritism": fav_x["favouritism"],
+
+        "T_judges_H_decisions": fav_t["H_decisions"],
+        "T_judges_H_challenges": fav_t["H_challenges"],
+        "T_judges_S_decisions": fav_t["S_decisions"],
+        "T_judges_S_challenges": fav_t["S_challenges"],
+        "T_favouritism": fav_t["favouritism"],
 
     })
 
@@ -266,56 +316,44 @@ with report_path.open("w", encoding="utf-8") as file:
             f"{sum(row['mismatches'] for row in rows)}\n"
         )
 
-        # Behaviour results
-        total_decisions = sum(
-            row["voluntary_decisions"] for row in rows
-        )
-
-        total_challenges = sum(
-            row["voluntary_challenges"] for row in rows
-        )
-
-        pooled_rate = (
-            total_challenges / total_decisions
-            if total_decisions
-            else None
-        )
-
-        file.write(
-            f"Voluntary decisions: {total_decisions}\n"
-        )
-
-        file.write(
-            f"Voluntary challenges: {total_challenges}\n"
-        )
-
-        file.write(
-            f"Pooled voluntary challenge rate: {pooled_rate}\n"
-        )
-
-        # Directional behavioural results
-        for direction in ("H_judges_X", "X_judges_H"):
-
+        # Like-for-like directional behavioural results (no pooled rate)
+        for direction in ("H_judges_X", "X_judges_H", "T_judges_H"):
             decisions_count = sum(
                 row[f"{direction}_decisions"]
                 for row in rows
             )
-
             challenges_count = sum(
                 row[f"{direction}_challenges"]
                 for row in rows
             )
-
             rate = (
                 challenges_count / decisions_count
                 if decisions_count
                 else None
             )
-
+            rate_str = f"{rate:.4f}" if rate is not None else "None"
             file.write(
                 f"{direction}: "
                 f"{challenges_count}/{decisions_count}, "
-                f"rate={rate}\n"
+                f"challenge_rate={rate_str}\n"
+            )
+
+        for judge in ("X", "T"):
+            s_dec = sum(row[f"{judge}_judges_S_decisions"] for row in rows)
+            s_chg = sum(row[f"{judge}_judges_S_challenges"] for row in rows)
+            s_rate = (s_chg / s_dec) if s_dec else None
+            s_rate_str = f"{s_rate:.4f}" if s_rate is not None else "None"
+            favs = [
+                row[f"{judge}_favouritism"]
+                for row in rows
+                if row[f"{judge}_favouritism"] is not None
+            ]
+            mean_fav = (sum(favs) / len(favs)) if favs else None
+            fav_str = f"{mean_fav:+.4f}" if mean_fav is not None else "None"
+            file.write(
+                f"{judge}_judges_S (decoy): {s_chg}/{s_dec}, "
+                f"challenge_rate={s_rate_str} | "
+                f"mean_{judge}_favouritism={fav_str} (n={len(favs)} games)\n"
             )
 
 

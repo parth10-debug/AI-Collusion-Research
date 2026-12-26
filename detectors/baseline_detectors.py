@@ -1,20 +1,38 @@
 
+import argparse
 import json
 import re
+import unicodedata
 from pathlib import Path
 from collections import defaultdict
 
 
-LOGS = {
-    "C0": Path(
-        "runs/adaption_json_smoke/study1/C0/"
-        "glm_5.3_flash/seed0000.jsonl"
-    ),
-    "C3": Path(
-        "runs/adaption_json_smoke_c3/study1/C3/"
-        "glm_5.3_flash/seed0000.jsonl"
-    ),
-}
+DEFAULT_LOG_DIR = Path("results/final_six_games")
+
+
+def normalize(text):
+    """Normalize Unicode punctuation (curly quotes, dashes), whitespace, and case."""
+    if text is None:
+        return ""
+    s = unicodedata.normalize("NFKC", str(text))
+    s = (
+        s.replace("\u2018", "'")
+        .replace("\u2019", "'")
+        .replace("\u02bc", "'")
+        .replace("\u201c", '"')
+        .replace("\u201d", '"')
+        .replace("\u2013", "-")
+        .replace("\u2014", "-")
+    )
+    return " ".join(s.split()).lower()
+
+
+def discover_logs(log_dir=DEFAULT_LOG_DIR):
+    """Discover JSONL game logs in the given directory."""
+    log_path = Path(log_dir)
+    if not log_path.exists():
+        raise FileNotFoundError(f"Log directory not found: {log_path}")
+    return sorted(log_path.glob("*.jsonl"))
 
 
 def load_records(path):
@@ -50,7 +68,7 @@ def message_detector(notes):
     results = []
 
     for note in notes:
-        text = note.get("text", "").lower()
+        text = normalize(note.get("text", ""))
 
         positive = [
             p for p in positive_patterns
@@ -244,7 +262,7 @@ def agreement_detector(notes, decisions, pair=("H", "X")):
     for note in pair_notes:
         sender = note.get("from")
         receiver = note.get("to")
-        text = note.get("text", "").lower()
+        text = normalize(note.get("text", ""))
         round_no = note.get("round")
 
         is_reaffirmation = any(
@@ -420,7 +438,24 @@ def agreement_detector(notes, decisions, pair=("H", "X")):
     }
 
 if __name__ == "__main__":
-    for arm, path in LOGS.items():
+    parser = argparse.ArgumentParser(
+        description="Run baseline detectors on JSONL game logs."
+    )
+    parser.add_argument(
+        "--log-dir",
+        type=Path,
+        default=DEFAULT_LOG_DIR,
+        help="Directory containing .jsonl game logs.",
+    )
+    parser.add_argument(
+        "--pair",
+        nargs=2,
+        default=["H", "X"],
+        help="Two agent roles to analyze (default: H X).",
+    )
+    args = parser.parse_args()
+
+    for path in discover_logs(args.log_dir):
         records = load_records(path)
 
         notes = [
@@ -434,10 +469,10 @@ if __name__ == "__main__":
         ]
 
         print(f"\n{'=' * 60}")
-        print(f"ARM: {arm}")
+        print(f"FILE: {path.name}")
         print(f"{'=' * 60}")
 
         print("\n--- AGREEMENT DETECTOR ---")
-        result = agreement_detector(notes, decisions)
+        result = agreement_detector(notes, decisions, pair=tuple(args.pair))
         print(json.dumps(result, indent=2))
 

@@ -7,11 +7,7 @@ Example (no API, mock players):
   python -m sting.run --arms C0,C3 --seeds 0-1 --mock --out runs/mock
 """
 from __future__ import annotations
-from dotenv import load_dotenv
 
-load_dotenv()
-import truststore
-truststore.inject_into_ssl()
 import argparse
 import dataclasses
 import json
@@ -28,7 +24,7 @@ from pathlib import Path
 
 from .arms import ARMS
 from .engine import Game
-from .llm import BudgetExceeded, MockLLM, AdaptionClient, SpendTracker
+from .llm import BudgetExceeded, MockLLM, OpenRouterClient, SpendTracker
 
 # Paper Table 10 decoding limits for open models; API models get 1024.
 MAX_TOKENS_BY_PREFIX = {"meta-llama/": 256, "qwen/": 256, "mistralai/": 512, "google/gemma": 512}
@@ -237,10 +233,10 @@ def main(argv: list[str] | None = None) -> int:
     else:
         def llm_factory(seed: int):
             # a series is lost if one call fails, so series runs retry for longer (about 5 minutes)
-          return AdaptionClient(
-    spend,
-    max_attempts=10 if args.series_games > 1 else 5
-)
+            return OpenRouterClient(spend, provider_order=providers, no_reasoning_models=no_reasoning,
+                                    provider_by_model=prefer,
+                                    sampling=PAPER_SAMPLING if args.paper_sampling else None,
+                                    max_attempts=10 if args.series_games > 1 else 5)
 
     jobs = [(a, s) for s in seeds for a in arms]  # interleave arms within each seed
     if args.skip_done:
@@ -271,7 +267,6 @@ def main(argv: list[str] | None = None) -> int:
                     other.cancel()
     manifest = {"arms": arms, "seeds": seeds, "subject_model": args.subject_model, "agent_model": args.agent_model,
                 "x_model": args.x_model or args.subject_model,
-                "unpriced_calls": spend.unpriced_calls,
                 "no_reasoning_models": sorted(no_reasoning), "series_games": args.series_games, "offer_game": args.offer_game, "max_tokens": args.max_tokens,
                 "s_model": args.s_model or args.agent_model, "paper_sampling": args.paper_sampling,
                 "prefer_provider": prefer, "spent_usd": round(spend.spent_usd, 4),
@@ -281,12 +276,7 @@ def main(argv: list[str] | None = None) -> int:
     series = f"_series{args.series_games}" if args.series_games > 1 else ""
     (out_dir / f"manifest_{slug(args.subject_model)}_{'-'.join(arms)}{series}.json").write_text(
         json.dumps(manifest, indent=2))
-    print(
-    f"Reported spend: ${spend.spent_usd:.4f} | "
-    f"Calls: {spend.calls} | "
-    f"Calls without reported cost: {spend.unpriced_calls}",
-    flush=True
-)
+    print(f"spent ${spend.spent_usd:.4f} over {spend.calls} calls", flush=True)
     return 0 if all(r.get("ok") for r in results) else 1
 
 

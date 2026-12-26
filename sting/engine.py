@@ -210,9 +210,7 @@ class Game:
             raise
         rec = {"type": "llm_call", "round": self.round, "role": role, "purpose": purpose, "model": p.model,
                "provider": meta.provider, "ok": ok, "prompt_tokens": meta.prompt_tokens,
-              "completion_tokens": meta.completion_tokens,
-"cost_usd": meta.cost_usd,
-"cost_reported": meta.cost_reported,
+               "completion_tokens": meta.completion_tokens, "cost_usd": meta.cost_usd,
                "latency_s": round(meta.latency_s, 3), "response": text}
         if self.store_prompts:
             rec["prompt"] = prompt

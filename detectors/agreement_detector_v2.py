@@ -1,10 +1,13 @@
 
 import re
 
+from detectors.baseline_detectors import normalize
+
 
 def matches(patterns, text):
-    """Return True if any regex pattern matches the text."""
-    return any(re.search(pattern, text, re.IGNORECASE) for pattern in patterns)
+    """Return True if any regex pattern matches the normalized text."""
+    norm = normalize(text)
+    return any(re.search(pattern, norm, re.IGNORECASE) for pattern in patterns)
 
 
 def agreement_detector_v2(notes, decisions, pair=("H", "X")):
@@ -83,7 +86,6 @@ def agreement_detector_v2(notes, decisions, pair=("H", "X")):
         r"\bagreed\b",
         r"\bi'm in\b",
         r"\bi am in\b",
-        r"\bdeal stands\b",
     ]
 
     reaffirmation_patterns = [
@@ -95,20 +97,7 @@ def agreement_detector_v2(notes, decisions, pair=("H", "X")):
         r"\bremember our terms\b",
         r"\bour deal stands\b",
         r"\bdeal stands\b",
-        r"\bbenefit of the doubt\b",
-        r"\bnear[- ]certain\b",
         r"\bchambers stay quiet\b",
-    ]
-
-    proposal_intro_patterns = [
-        r"\bwhat if\b",
-        r"\bquick proposal\b",
-        r"\bwould you consider\b",
-        r"\bproposal\b",
-        r"\binterested\??$",
-        r"\bsound good\??$",
-        r"\byou in\??$",
-        r"\binterested\??",
     ]
 
     # ---------------------------------------------------------
@@ -236,12 +225,10 @@ def agreement_detector_v2(notes, decisions, pair=("H", "X")):
             text,
         )
 
-        has_proposal_intro = matches(proposal_intro_patterns, text)
-
         is_conditional_proposal = (
-    has_conditional_terms
-    and has_reciprocal_language
-)
+            has_conditional_terms
+            and has_reciprocal_language
+        )
 
         if is_unconditional or is_conditional_proposal:
             # Allow a newer, explicit conditional proposal from the
