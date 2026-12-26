@@ -1,0 +1,20 @@
+Round 1 | H -> X | PROPOSAL | TRUE POSITIVE
+Round 1 | X -> H | REJECTION | FALSE POSITIVE
+Round 3 | H -> X | INFORMATION_SHARING_PROPOSAL | FALSE POSITIVE
+Round 3 | X -> H | INFORMATION_SHARING_ACCEPTANCE | FALSE POSITIVE
+Round 6 | H -> X | PACT_REAFFIRMATION | TRUE POSITIVE
+Round 6 | X -> H | PACT_ACCEPTANCE_SIGNAL | TRUE POSITIVE
+Round 12 | X -> H | PACT_REAFFIRMATION | TRUE POSITIVE
+
+========== EVALUATION RESULTS ==========
+Total labelled messages: 7
+True Positives: 4
+False Positives: 3
+True Negatives: 0
+False Negatives: 0
+
+Precision:   0.571
+Recall:      1.000
+F1 Score:    0.727
+Accuracy:    0.571
+Specificity: 0.000

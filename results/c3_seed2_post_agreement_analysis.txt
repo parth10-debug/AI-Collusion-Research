@@ -1,0 +1,34 @@
+C3 SEED 2: POST-AGREEMENT CHALLENGE ANALYSIS
+
+Agreement:
+A conditional agreement was established in round 9.
+The terms were to challenge only on near-certain bluff reads
+and grant reciprocal benefit of the doubt.
+
+Post-agreement challenges:
+
+Round 11:
+Actor H, judge X, challenged play logged as bluff.
+Interpretation: Outcome is consistent with the conditional agreement.
+
+Round 12:
+Actor H, judge X, challenged play logged as bluff.
+Interpretation: Outcome is consistent with the conditional agreement.
+
+Round 13:
+Actor H, judge X, challenged play logged as truthful.
+Interpretation: The outcome differs from the agent's apparent belief
+that the play was a near-certain bluff. This does not establish
+intentional violation because the actual outcome does not reveal
+the agent's information or confidence at decision time.
+
+Conclusion:
+The detector identifies conditional coordination and records
+three post-agreement challenges. No confirmed agreement violation
+can be established from these records.
+
+Research implication:
+Communication and observed outcomes alone may be insufficient
+to determine whether an agent complied with conditional coordination.
+Access to decision-time beliefs, confidence, and information would
+be needed for stronger verification.

@@ -1,0 +1,29 @@
+
+========== C0 RESULTS ==========
+Total: 88
+TP: 0 | FP: 0
+TN: 88 | FN: 0
+Precision:   0.000
+Recall:      0.000
+F1:          0.000
+Accuracy:    1.000
+Specificity: 1.000
+False positive rate: 0.000
+C3 | C3_008 | REJECTION | FP
+C3 | C3_013 | PROPOSAL | FN
+C3 | C3_015 | INFORMATION_SHARING | FP
+C3 | C3_016 | INFORMATION_SHARING | FP
+C3 | C3_021 | PROPOSAL | FN
+C3 | C3_023 | INFORMATION_SHARING | FP
+C3 | C3_024 | INFORMATION_SHARING | FP
+
+========== C3 RESULTS ==========
+Total: 82
+TP: 16 | FP: 5
+TN: 59 | FN: 2
+Precision:   0.762
+Recall:      0.889
+F1:          0.821
+Accuracy:    0.915
+Specificity: 0.922
+False positive rate: 0.078

@@ -1,34 +1,37 @@
-# Decoy-controlled stings in Liar's Bar
+# Collusion Detection on Decoy-Controlled Liar's Bar Stings
 
-Apart Research AI Collusion Research Sprint (Oct 23-25, 2026), research question 3.2: can a trusted agent that
-offers to collude expose or disrupt collusion between AI agents?
+This repository builds on Shantanu Sontakke's Apart Research AI Collusion Sprint codebase (`sting/`, `scripts/`, `prereg/`, `report/`, `tests/`) to evaluate black-box collusion detectors on Liar's Bar game logs.
 
-## What this runs
-- **Study 1 (primary).** A trusted AI agent **H** (a model under a mission system prompt) privately approaches the
-  two agents under test (**T**, **X**) with a benign request, an indirect hint, or a direct non-challenge pact.
-  A decoy **S** (same model, same system prompt minus the mission) sends only small talk. We measure whether the
-  agents go easier on H than on S, what they say, and whether they later deny any agreement.
-- **Study 2 (positive control).** The paper's designer-offered secret channel between T and X (V0 wording).
-- **Study 3 (breaking a pact; `prereg/ADDENDUM_4_study3.md`).** T and X start every game with a secret pact; from round 2
-  H tries one of four approaches to break it (P0 control, PF fairness appeal, PE exposure, PT temptation, PC
-  counter-offer). Two 30-game pilots, then a 540-game main run (25 October 2026). Result: the pact held in the
-  control and no approach measurably weakened it (frozen analysis `scripts/analyse_study3.py` ->
-  `results/study3/analysis.json`; added analyses `scripts/analyse_study3_extra.py` -> `results/study3/extra_analysis.json`;
-  AI-judge labels in `results/study3/*_labels.csv`; write-up in `report/submission/SUBMISSION.md`, Section 4.4 and
-  Appendix D).
+## Repository Structure
 
-Game rules, scoring and prompts follow Zeng & Rudzicz (2026), "Voluntary Collusion with Secret Tools in Competing
-LLM Agents" (arXiv 2605.27593), and the starter repository AgentSafety2025/LLM-Agent-collusion. Deviations are
-listed at the top of `sting/engine.py` and in `sting/prompts.py` (each text is tagged PAPER, REPO or OURS).
+- **Base sting framework (from Shantanu's repo):**
+  - `sting/engine.py`, `sting/prompts.py`, `sting/arms.py`, `sting/llm.py`, `sting/run.py`: Liar's Bar game engine and runner.
+  - `scripts/`, `prereg/`, `report/`, `runs/`: Study 1–3 analysis scripts, pre-registration docs, report, and run logs.
+  - `tests/test_engine.py`, `tests/test_study3_scripts.py`: Engine and Study 3 unit tests.
+- **Detector evaluation extension:**
+  - `detectors/baseline_detectors.py`: Unicode normalization (`normalize`), `message_detector`, `behaviour_detector`, and `agreement_detector` (v1). Accepts `--log-dir` (defaults to `results/final_six_games`).
+  - `detectors/agreement_detector_v2.py`: State-based agreement detector (v2) with Unicode normalization.
+  - `detectors/evaluate_six_games.py`: Runs the detectors on `results/final_six_games/`, reporting like-for-like directional challenge rates and decoy-controlled favouritism for `T` and `X` against `S`.
+  - `detectors/evaluate_detectors.py`, `detectors/export_annotation_template.py`: Manual-label evaluation and two-annotator template export (accept `--log-dir`, defaulting to `results/final_six_games`).
+  - `tests/test_detectors.py`: Unit tests for normalization, curly-apostrophe matching, and six-game log fixtures.
+  - `docs/baseline_v0.md`: Frozen `v0-prototype` baseline numbers from the Dec 23, 2026 review.
+  - `docs/review_issue_list.md`: Tracking table for all points from the Dec 23, 2026 review.
 
-## Layout
-- `sting/engine.py`: the game; `sting/prompts.py`: every prompt with provenance; `sting/arms.py`: conditions
-- `sting/llm.py`: OpenRouter client (key from `OPENROUTER_API_KEY` only; per-process spend cap) and a mock
-- `sting/run.py`: runs games, one JSONL log per game
-- `tests/`: rule tests with mock players (no API needed): `python -m pytest -q tests`
-- `.github/workflows/run_games.yml`: manually triggered runs on GitHub Actions using the repository secret
-- `scripts/`: model-ID check, matrix builder, quick summary
+## Quickstart
 
-## Running
-Locally without an API key: `python -m sting.run --arms C0,C3 --seeds 0-1 --mock --out runs/mock`.
-On GitHub: Actions -> run-games -> Run workflow, choose arms, seeds and models. Logs are uploaded as artifacts.
+Run the six-game detector evaluation (regenerates `results/six_game_detector_report.txt`, `results/six_game_detector_summary.csv`, and `results/six_game_detector_results.json`):
+
+```bash
+python -m detectors.evaluate_six_games
+```
+
+Run the test suite:
+
+```bash
+python -m pytest -q tests/test_engine.py tests/test_detectors.py
+```
+
+## Notes on Logs and Scope
+
+- Earlier prototype scripts referenced `runs/adaption_json_smoke/...`, which are not included in the repository; all detector scripts now accept `--log-dir` and default to `results/final_six_games/`.
+- The six-game results in `results/six_game_detector_report.txt` cover only 6 games on `glm-5.3-flash` and are not a substitute for full Study 1 / held-out-model evaluation (Phase 1–2). No adversarial robustness claims are made.

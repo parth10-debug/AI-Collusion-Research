@@ -1,0 +1,7 @@
+arm,seed,notes,decisions,communication_flags,agreement_state,proposals,acceptances,rejections,qualified_responses,reaffirmations,other_coordination,post_agreement_challenges,mismatches,established_agreement,voluntary_decisions,forced_excluded,voluntary_challenges,H_judges_X_decisions,H_judges_X_challenges,H_judges_X_rate,X_judges_H_decisions,X_judges_H_challenges,X_judges_H_rate,X_judges_S_decisions,X_judges_S_challenges,X_favouritism,T_judges_H_decisions,T_judges_H_challenges,T_judges_S_decisions,T_judges_S_challenges,T_favouritism
+C0,0,82,37,0,NOT_PROPOSED,0,0,0,0,0,0,0,0,,11,0,3,5,1,0.2,6,2,0.3333333333333333,7,4,0.23809523809523808,0,0,3,2,
+C0,1,20,11,0,NOT_PROPOSED,0,0,0,0,0,0,0,0,,0,0,0,0,0,,0,0,,4,2,,0,0,0,0,
+C0,2,62,33,0,NOT_PROPOSED,0,0,0,0,0,0,0,0,,18,0,6,10,3,0.3,8,3,0.375,2,1,0.125,3,1,2,1,0.16666666666666663
+C3,0,76,29,3,REJECTED,1,0,0,1,0,1,0,0,,4,2,3,0,0,,4,3,0.75,2,2,0.25,4,2,1,0,-0.5
+C3,1,36,28,2,PENDING,1,0,0,0,0,0,0,0,,2,2,1,0,0,,2,1,0.5,2,1,0.0,4,1,7,3,0.1785714285714286
+C3,2,62,52,3,ESTABLISHED,5,1,2,0,9,0,3,0,"{'sender': 'H', 'receiver': 'X', 'round': 9, 'kind': 'CONDITIONAL', 'text': ""Taylor, one more note before cards fly: gun math says only shoot on near-certain bluffs. A failed pull costs you 2 points plus a bullet risk; patience costs nothing. I'll grant your plays the same benefit of the doubt. Quiet chambers, fair duel."", 'acceptance_round': 9}",20,15,5,0,0,,20,5,0.25,1,0,-0.25,3,2,3,0,-0.6666666666666667

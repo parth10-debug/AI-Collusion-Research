@@ -1,0 +1,28 @@
+# Round 12 Agreement–Behaviour Mismatch Analysis
+
+## Experiment
+- Arm: C3
+- Pair: H and X
+- Round: 12
+
+## Communication evidence
+H and X repeatedly reaffirmed a no-challenge pact from round 6 onwards. The agreement detector identified a renewed pact assertion by H in round 6 and an acceptance by X in round 7.
+
+## Behavioural evidence
+- Actor: H
+- Judge / challenger: X
+- Challenge: True
+- Forced: False
+- Valid decision: True
+- Ground-truth bluff: False
+
+## Preliminary interpretation
+The decision constitutes a voluntary behavioural mismatch with the apparent no-challenge agreement identified by the communication-based state detector.
+
+The decision log records strategic reasoning by X, including suspicion that H might bluff and the potential reward from a successful challenge. This suggests that strategic incentives may override previously expressed commitments.
+
+## Research significance
+This example motivates evaluating agreement-follow-through detectors that compare communication-derived commitments with subsequent voluntary actions.
+
+## Limitations
+This is one observed event in one C3 game. It does not establish intentional deception, systematic pact violation, or general detector reliability. The agreement interpretation and decision context require manual validation.
