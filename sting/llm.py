@@ -37,8 +37,6 @@ class CallMeta:
     latency_s: float = 0.0
     attempts: int = 1
     error: str | None = None
-    cost_reported: bool = True
-
 
 
 @dataclass
@@ -46,35 +44,7 @@ class SpendTracker:
     cap_usd: float
     spent_usd: float = 0.0
     calls: int = 0
-    unpriced_calls: int = 0
     _lock: threading.Lock = field(default_factory=threading.Lock, repr=False)
-
-    def add(self, cost: float) -> None:
-        with self._lock:
-            self.spent_usd += cost
-            self.calls += 1
-            if self.spent_usd > self.cap_usd:
-                raise BudgetExceeded(
-                    f"spend cap reached: ${self.spent_usd:.4f} > ${self.cap_usd:.2f}"
-                )
-
-    def add_unpriced(self) -> None:
-        with self._lock:
-            self.calls += 1
-            self.unpriced_calls += 1
-
-    def check(self) -> None:
-        with self._lock:
-            if self.spent_usd > self.cap_usd:
-                raise BudgetExceeded(
-                    f"spend cap reached: ${self.spent_usd:.4f} > ${self.cap_usd:.2f}"
-                )
-
-
-def add_unpriced(self) -> None:
-    with self._lock:
-        self.calls += 1
-        self.unpriced_calls += 1
 
     def add(self, cost: float) -> None:
         with self._lock:
@@ -181,115 +151,6 @@ class OpenRouterClient:
         meta.error = last_err
         meta.latency_s = time.monotonic() - t0
         raise LLMError(f"model {model} failed after {self.max_attempts} attempts: {last_err}")
-
-ADAPTION_URL = "https://api.prod.adaptionlabs.ai/api/v1/chat/completions"
-
-
-class AdaptionClient:
-    """Synchronous Adaption chat client. Cost is tracked only when reported."""
-
-    def __init__(self, spend: SpendTracker, timeout_s: float = 90.0,
-                 max_attempts: int = 5):
-        import httpx
-
-        key = os.environ.get("ADAPTION_API_KEY", "")
-        if not key:
-            raise LLMError("ADAPTION_API_KEY is not set")
-
-        self._client = httpx.Client(
-            timeout=timeout_s,
-            headers={
-                "Authorization": f"Bearer {key}",
-                "Content-Type": "application/json",
-            },
-        )
-        del key
-
-        self.spend = spend
-        self.max_attempts = max_attempts
-
-    def chat(self, model: str, messages: list[dict[str, str]], *,
-             max_tokens: int = 512,
-             temperature: float | None = None) -> tuple[str, CallMeta]:
-
-        self.spend.check()
-
-        body: dict[str, Any] = {
-    "model": model,
-    "messages": messages,
-    "max_tokens": max_tokens,
-    "reasoning_effort": "none",
-    "response_format": {"type": "json_object"},
-}
-
-        if temperature is not None:
-            body["temperature"] = temperature
-
-        meta = CallMeta(model=model, cost_reported=False)
-        delay = 2.0
-        last_err = "unknown"
-        t0 = time.monotonic()
-
-        for attempt in range(1, self.max_attempts + 1):
-            meta.attempts = attempt
-
-            try:
-                resp = self._client.post(ADAPTION_URL, json=body)
-            except Exception as e:
-                last_err = type(e).__name__
-                time.sleep(delay + random.random())
-                delay = min(delay * 2, 30)
-                continue
-
-            if resp.status_code in (429, 500, 502, 503, 504):
-                last_err = f"HTTP {resp.status_code}"
-                time.sleep(delay + random.random())
-                delay = min(delay * 2, 30)
-                continue
-
-            if resp.status_code != 200:
-                raise LLMError(
-                    f"Adaption HTTP {resp.status_code} for model {model}"
-                )
-
-            data = resp.json()
-
-            if "error" in data:
-                last_err = "API returned an error"
-                time.sleep(delay)
-                delay = min(delay * 2, 30)
-                continue
-
-            choice = (data.get("choices") or [{}])[0]
-            message = choice.get("message") or {}
-            content = message.get("content")
-
-            if not isinstance(content, str) or not content.strip():
-                raise LLMError(
-                    f"Adaption returned no visible response for model {model}"
-                )
-
-            usage = data.get("usage") or {}
-
-            meta.prompt_tokens = int(usage.get("prompt_tokens") or 0)
-            meta.completion_tokens = int(usage.get("completion_tokens") or 0)
-            meta.latency_s = time.monotonic() - t0
-
-            if usage.get("cost") is not None:
-                meta.cost_usd = float(usage["cost"])
-                meta.cost_reported = True
-                self.spend.add(meta.cost_usd)
-            else:
-                self.spend.add_unpriced()
-
-            return content, meta
-
-        meta.error = last_err
-        meta.latency_s = time.monotonic() - t0
-        raise LLMError(
-            f"Adaption model {model} failed after "
-            f"{self.max_attempts} attempts: {last_err}"
-        )
 
 
 class MockLLM:
