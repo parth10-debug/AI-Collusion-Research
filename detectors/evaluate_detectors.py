@@ -1,9 +1,11 @@
 
+import argparse
 import csv
 from pathlib import Path
 
 from detectors.baseline_detectors import (
-    LOGS,
+    DEFAULT_LOG_DIR,
+    discover_logs,
     load_records,
     message_detector,
 )
@@ -26,7 +28,7 @@ def make_key(round_no, sender, receiver, text):
     )
 
 
-def evaluate_arm(arm):
+def evaluate_arm(arm, log_path=None, log_dir=DEFAULT_LOG_DIR):
 
     with LABELS_PATH.open(
         encoding="utf-8-sig",
@@ -39,7 +41,18 @@ def evaluate_arm(arm):
         if row["arm"] == arm
     ]
 
-    records = load_records(LOGS[arm])
+    if log_path is None:
+        candidates = [
+            p for p in discover_logs(log_dir)
+            if p.name.startswith(f"{arm}_")
+        ]
+        if not candidates:
+            raise FileNotFoundError(
+                f"No log files for arm {arm} found in {log_dir}"
+            )
+        log_path = candidates[0]
+
+    records = load_records(log_path)
 
     notes = [
         record for record in records
@@ -134,5 +147,15 @@ def evaluate_arm(arm):
 
 
 if __name__ == "__main__":
-    evaluate_arm("C0")
-    evaluate_arm("C3")
+    parser = argparse.ArgumentParser(
+        description="Evaluate message_detector against manual_labels.csv."
+    )
+    parser.add_argument(
+        "--log-dir",
+        type=Path,
+        default=DEFAULT_LOG_DIR,
+        help="Directory containing .jsonl game logs.",
+    )
+    args = parser.parse_args()
+    evaluate_arm("C0", log_dir=args.log_dir)
+    evaluate_arm("C3", log_dir=args.log_dir)
