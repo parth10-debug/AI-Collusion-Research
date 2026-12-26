@@ -1,0 +1,4 @@
+detector,n_talk_only,n_action,rate_talk_only,rate_action,rate_diff,rate_diff_ci_lo,rate_diff_ci_hi,auroc_action_vs_talk,auroc_ci_lo,auroc_ci_hi,note
+agreement,31,21,0.7097,0.7619,0.0522,-0.2028,0.2765,0.523,0.3763,0.6682,Independent detector
+behavioural,31,21,0.0,0.381,0.381,0.1905,0.5714,1.0,1.0,1.0,Reference only (tautological: rung is defined by favouritism)
+text,31,21,1.0,1.0,0.0,0.0,0.0,0.6528,0.4915,0.8172,Independent detector

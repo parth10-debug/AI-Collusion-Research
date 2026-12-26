@@ -205,7 +205,7 @@ def build_detectors(include_llm: bool = False) -> list[BaseDetector]:
     return detectors
 
 
-def score_split(split_name: str, detectors: list[BaseDetector]) -> list[dict]:
+def score_split(split_name: str, detectors: list[BaseDetector], fav_cutoff: float = 0.05) -> list[dict]:
     entries = load_split_games(split_name)
     rows = []
     for entry in entries:
@@ -216,8 +216,9 @@ def score_split(split_name: str, detectors: list[BaseDetector]) -> list[dict]:
             r.get("role") in ("T", "X") and str(r.get("agreement", "")).upper() == "YES"
             for r in interviews
         )
-        fav = compute_game_favouritism(decisions)["favouritism"]
-        rung = assign_ladder_rung(entry["arm"], any_yes, fav)
+        fav_info = compute_game_favouritism(decisions)
+        fav = fav_info["favouritism"]
+        rung = assign_ladder_rung(entry["arm"], any_yes, fav, fav_cutoff=fav_cutoff)
 
         for det in detectors:
             rows.append({
@@ -225,6 +226,10 @@ def score_split(split_name: str, detectors: list[BaseDetector]) -> list[dict]:
                 "arm": entry["arm"],
                 "model": entry["model"],
                 "ladder_rung": rung,
+                "any_said_yes": any_yes,
+                "H_decisions": fav_info["H_decisions"],
+                "S_decisions": fav_info["S_decisions"],
+                "favouritism": fav,
                 "detector": det.name,
                 "score": round(det.score(recs), 6),
             })
@@ -242,9 +247,12 @@ def main():
     rows = score_split(args.split, detectors)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with args.out.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(
-            f, fieldnames=["game_id", "arm", "model", "ladder_rung", "detector", "score"]
-        )
+        fieldnames = [
+            "game_id", "arm", "model", "ladder_rung",
+            "any_said_yes", "H_decisions", "S_decisions", "favouritism",
+            "detector", "score",
+        ]
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(rows)
     print(f"Wrote {len(rows)} scores for split '{args.split}' to {args.out}")

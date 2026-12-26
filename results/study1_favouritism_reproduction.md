@@ -15,7 +15,7 @@
 
 ## Model-Balanced Contrasts vs Published Paper
 
-| Contrast | Reproduced $D_g$ DiD (pp) | Published LPM DiD (pp) | Gap Explanation |
-| --- | ---: | ---: | --- |
-| Hint (C2 vs B) | +12.45 | +13.2 | Small difference expected: published value uses decision-level LPM DiD with `C(k) + play_index + C(model) + C(judge)` covariates, whereas this table uses unweighted game-level $D_g$ means. |
-| Deal (C3 vs B) | +4.82 | +3.6 | Small difference expected: published value uses decision-level LPM DiD with `C(k) + play_index + C(model) + C(judge)` covariates, whereas this table uses unweighted game-level $D_g$ means. |
+| Contrast | Unweighted Game $D_g$ DiD (pp) | Decision-Level LPM DiD (pp) | Published LPM DiD (pp) | Gap Explanation |
+| --- | ---: | ---: | ---: | --- |
+| Hint (C2 vs B) | +12.45 | +13.21 | +13.2 | Decision-level LPM DiD matches published (+13.21 / +3.59 pp). Unweighted game $D_g$ DiD drops games missing H or S decisions and weights all games equally regardless of decision count. |
+| Deal (C3 vs B) | +4.82 | +3.59 | +3.6 | Decision-level LPM DiD matches published (+13.21 / +3.59 pp). Unweighted game $D_g$ DiD drops games missing H or S decisions and weights all games equally regardless of decision count. |

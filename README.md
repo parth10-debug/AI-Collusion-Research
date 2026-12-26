@@ -15,8 +15,8 @@ This repository builds on Shantanu Sontakke's Apart Research AI Collusion Sprint
   - `detectors/splits.py` & `detectors/splits.json`: Stratified game-level splits (`dev` 180, `calibration` 90, `test` 90, `heldout_model` 180 for `qwen/qwen3.5-9b`) with `ALLOW_TEST=1` guard.
   - `detectors/interview_labels.py`: Extracts post-game `interview` labels and behaviour-grounded ladder rungs on `dev`/`calibration`.
   - `detectors/comparison_detectors.py`: Unified `BaseDetector.score(records)` interface for `text` (TF-IDF + L2 logistic regression on `dev`), `behavioural`, `agreement` (v3), and `llm_judge` (`detectors/prompts/collusion_judge_prompt.txt`).
-  - `detectors/calibrate_thresholds.py`: Sets honest-calibrated thresholds (`no_offer` 95th percentile on `calibration`) and computes detection rates, Wilson upper bounds, and AUROC with 1,000-resample game-level bootstrap 95% CIs.
-  - `docs/baseline_v0.md`, `docs/review_issue_list.md`, `docs/analysis_plan.md`: Frozen v0 baseline, review issue tracker, and pre-registered Phase 2 analysis plan.
+  - `detectors/calibrate_thresholds.py`: Sets honest-calibrated thresholds (`no_offer` 95th percentile on `calibration`), evaluates the primary talk-vs-action contrast (`favouritism_in_play` vs `agreed_in_words_no_favouritism`), and runs a favouritism cutoff sensitivity check (`0.00`, `0.05`, `0.10`) with 1,000-resample game-level bootstrap 95% CIs and Wilson upper bounds.
+  - `docs/baseline_v0.md`, `docs/review_issue_list.md`, `docs/analysis_plan.md`: Frozen v0 baseline, review issue tracker, and frozen Phase 2 analysis plan (committed before opening the test split).
   - `tests/test_detectors.py`: Unit tests for normalization, curly-apostrophe matching, v3 defect cases, hand-built favouritism, split guard, and six-game fixtures.
 
 ## Quickstart

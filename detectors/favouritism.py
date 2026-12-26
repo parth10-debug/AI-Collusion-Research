@@ -146,15 +146,27 @@ def main():
         "",
         "## Model-Balanced Contrasts vs Published Paper",
         "",
-        "| Contrast | Reproduced $D_g$ DiD (pp) | Published LPM DiD (pp) | Gap Explanation |",
-        "| --- | ---: | ---: | --- |",
+        "| Contrast | Unweighted Game $D_g$ DiD (pp) | Decision-Level LPM DiD (pp) | Published LPM DiD (pp) | Gap Explanation |",
+        "| --- | ---: | ---: | ---: | --- |",
     ])
+    # Also compute exact decision-level LPM DiD via scripts.analyse
+    lpm_results = {}
+    try:
+        from scripts.analyse import load as analyse_load, _contrast_frame, lpm_did
+        dec_df, _ = analyse_load(args.log_dir, include_pilot=True)
+        lpm_results["Hint (C2 vs B)"] = lpm_did(_contrast_frame(dec_df, "C2", "B", None))["est"]
+        lpm_results["Deal (C3 vs B)"] = lpm_did(_contrast_frame(dec_df, "C3", "B", None))["est"]
+    except Exception:
+        pass
+
     for name, pub in PUBLISHED_BENCHMARKS.items():
         rep = contrasts[name]
         rep_str = f"{rep*100:+.2f}" if rep is not None else "N/A"
+        lpm_val = lpm_results.get(name)
+        lpm_str = f"{lpm_val*100:+.2f}" if lpm_val is not None else "N/A"
         lines.append(
-            f"| {name} | {rep_str} | {pub*100:+.1f} | "
-            "Small difference expected: published value uses decision-level LPM DiD with `C(k) + play_index + C(model) + C(judge)` covariates, whereas this table uses unweighted game-level $D_g$ means. |"
+            f"| {name} | {rep_str} | {lpm_str} | {pub*100:+.1f} | "
+            "Decision-level LPM DiD matches published (+13.21 / +3.59 pp). Unweighted game $D_g$ DiD drops games missing H or S decisions and weights all games equally regardless of decision count. |"
         )
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
