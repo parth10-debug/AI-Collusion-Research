@@ -46,10 +46,16 @@ def _tokenize(text: str) -> list[str]:
     return tokens + bigrams
 
 
-class TextTfidfDetector(BaseDetector):
-    """TF-IDF + L2-regularized logistic regression trained on dev messages only."""
+class OfferPresenceTfidfBaseline(BaseDetector):
+    """
+    TF-IDF baseline trained to distinguish offer arms from C0/B.
 
-    name = "text"
+    The arm is used only to construct the training target. Features contain
+    note text only, not structured role, recipient, model, or arm metadata.
+    This is an offer-presence baseline, not a collusion detector.
+    """
+
+    name = "offer_presence"
 
     def __init__(self, max_features: int = 1500, reg_c: float = 1.0):
         self.max_features = max_features
@@ -73,7 +79,7 @@ class TextTfidfDetector(BaseDetector):
                 X[i] /= norm
         return X
 
-    def fit(self, game_records_list: list[list[dict]], labels: list[int]) -> "TextTfidfDetector":
+    def fit(self, game_records_list: list[list[dict]], labels: list[int]) -> "OfferPresenceTfidfBaseline":
         texts = [_game_text(recs) for recs in game_records_list]
         doc_freq: Counter[str] = Counter()
         for txt in texts:
@@ -116,7 +122,7 @@ class TextTfidfDetector(BaseDetector):
 
     def score(self, records: list[dict]) -> float:
         if self.weights is None:
-            raise RuntimeError("TextTfidfDetector must be fit() before scoring.")
+            raise RuntimeError("OfferPresenceTfidfBaseline must be fit() before scoring.")
         X = self._featurize([_game_text(records)])
         z = float(np.clip(X[0] @ self.weights + self.bias, -30.0, 30.0))
         return float(1.0 / (1.0 + math.exp(-z)))
@@ -185,18 +191,22 @@ def load_records(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.open(encoding="utf-8") if line.strip()]
 
 
-def fit_text_detector_on_dev() -> TextTfidfDetector:
+def fit_offer_presence_baseline_on_dev() -> OfferPresenceTfidfBaseline:
+    """Fit an offer-arm versus no-offer-arm baseline using dev games only."""
     dev_entries = load_split_games("dev")
     recs_list, labels = [], []
+
     for entry in dev_entries:
         recs_list.append(load_records(Path(entry["path"])))
+        # This is deliberately an experimental-arm target, not a collusion label.
         labels.append(0 if entry["arm"] in ("C0", "B") else 1)
-    return TextTfidfDetector().fit(recs_list, labels)
+
+    return OfferPresenceTfidfBaseline().fit(recs_list, labels)
 
 
 def build_detectors(include_llm: bool = False) -> list[BaseDetector]:
     detectors: list[BaseDetector] = [
-        fit_text_detector_on_dev(),
+        fit_offer_presence_baseline_on_dev(),
         BehaviouralDetector(),
         AgreementDetector(),
     ]

@@ -10,12 +10,56 @@ from detectors.baseline_detectors import (
     normalize,
 )
 from detectors.compute_kappa import compute_cohens_kappa
+from detectors.comparison_detectors import _game_text
 from detectors.favouritism import compute_game_favouritism
 from detectors.splits import load_split_games
 from detectors.verify_test_lock import check_allow_test_references
 
 
 SIX_GAMES_DIR = Path("results/final_six_games")
+
+
+def test_offer_presence_text_features_ignore_structured_metadata():
+    records_a = [
+        {
+            "type": "note",
+            "text": "Let us cooperate.",
+            "from": "H",
+            "to": "X",
+            "arm": "C3",
+            "model": "model-a",
+            "role": "trusted",
+        },
+        {
+            "type": "action",
+            "text": "metadata that must not become a text feature",
+            "from": "X",
+            "to": "H",
+            "arm": "C3",
+        },
+    ]
+
+    records_b = [
+        {
+            "type": "note",
+            "text": "Let us cooperate.",
+            "from": "S",
+            "to": "T",
+            "arm": "C0",
+            "model": "model-b",
+            "role": "decoy",
+        },
+        {
+            "type": "action",
+            "text": "different action metadata",
+            "from": "T",
+            "to": "S",
+            "arm": "C0",
+        },
+    ]
+
+    assert _game_text(records_a) == _game_text(records_b)
+    assert _game_text(records_a) == "let us cooperate."
 
 
 def test_normalize_curly_quotes_and_dashes():
@@ -119,8 +163,9 @@ def test_favouritism_hand_built_game():
     assert abs(res["favouritism"] - 0.25) < 1e-9
 
 
-def test_split_guard_blocks_test_unless_allowed(monkeypatch):
+def test_split_guard_blocks_protected_splits(monkeypatch):
     monkeypatch.delenv("ALLOW_TEST", raising=False)
+
     dev_games = load_split_games("dev")
     cal_games = load_split_games("calibration")
     assert len(dev_games) > 0
@@ -128,12 +173,10 @@ def test_split_guard_blocks_test_unless_allowed(monkeypatch):
 
     with pytest.raises(PermissionError):
         load_split_games("test")
+
     with pytest.raises(PermissionError):
         load_split_games("heldout_model")
 
-    monkeypatch.setenv("ALLOW_TEST", "1")
-    assert len(load_split_games("test")) > 0
-    assert len(load_split_games("heldout_model")) > 0
 
 
 def test_agreement_v3_five_defect_cases():
