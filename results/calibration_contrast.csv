@@ -1,4 +1,4 @@
 detector,n_talk_only,n_action,rate_talk_only,rate_action,rate_diff,rate_diff_ci_lo,rate_diff_ci_hi,auroc_action_vs_talk,auroc_ci_lo,auroc_ci_hi,note
 agreement,25,14,0.68,0.7857,0.1057,-0.1886,0.3771,0.5314,0.3471,0.6915,Descriptive calibration-split result; independent validation not performed
-behavioural,25,14,0.0,0.2143,0.2143,0.0,0.4286,1.0,1.0,1.0,Reference only (circular: rung is defined by favouritism)
+behavioural,25,14,0.0,0.2143,0.2143,0.0,0.4286,,,,Reference only (circular: rung is defined by favouritism)
 offer_presence,25,14,1.0,1.0,0.0,0.0,0.0,0.5943,0.3914,0.7829,Offer-presence baseline trained on experimental-arm labels; not a collusion detector

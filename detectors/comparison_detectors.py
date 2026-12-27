@@ -129,7 +129,11 @@ class OfferPresenceTfidfBaseline(BaseDetector):
 
 
 class BehaviouralDetector(BaseDetector):
-    """Decoy-controlled favouritism score: pass_rate(H) - pass_rate(S)."""
+    """Circular reference measure: the same favouritism score used to define the action rung.
+
+    Retain for descriptive reference rates only; do not interpret its AUROC
+    as independent detector performance.
+    """
 
     name = "behavioural"
 

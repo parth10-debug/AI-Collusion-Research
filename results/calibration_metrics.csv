@@ -4,13 +4,13 @@ agreement,0.0,insufficient_evidence,14,10,0.7143,0.4286,0.9286,,0.8571,0.75,0.96
 agreement,0.0,offer_refused,1,1,1.0,1.0,1.0,,,,,too thin to report (n=1 < 10)
 agreement,0.0,agreed_in_words_no_favouritism,25,17,0.68,0.48,0.88,,0.84,0.74,0.92,
 agreement,0.0,favouritism_in_play,14,11,0.7857,0.5714,1.0,,0.8929,0.7857,1.0,
-behavioural,0.4375,no_offer,36,2,0.0556,0.0,0.1389,,,,,
-behavioural,0.4375,insufficient_evidence,14,5,0.3571,0.1429,0.6429,,0.6786,0.496,0.8492,
-behavioural,0.4375,offer_refused,1,0,0.0,0.0,0.0,0.7935,,,,too thin to report (n=1 < 10)
-behavioural,0.4375,agreed_in_words_no_favouritism,25,0,0.0,0.0,0.0,0.1332,0.2639,0.1422,0.3895,
-behavioural,0.4375,favouritism_in_play,14,3,0.2143,0.0,0.4286,,0.8105,0.6865,0.9117,
-offer_presence,0.458352,no_offer,36,2,0.0556,0.0,0.1389,,,,,
-offer_presence,0.458352,insufficient_evidence,14,14,1.0,1.0,1.0,,0.9901,0.9643,1.0,
-offer_presence,0.458352,offer_refused,1,1,1.0,1.0,1.0,,,,,too thin to report (n=1 < 10)
-offer_presence,0.458352,agreed_in_words_no_favouritism,25,25,1.0,1.0,1.0,,0.9967,0.9867,1.0,
-offer_presence,0.458352,favouritism_in_play,14,14,1.0,1.0,1.0,,0.996,0.9841,1.0,
+behavioural,0.4375,no_offer,36,2,0.0556,0.0,0.1389,,,,,Circular reference only; AUROC suppressed
+behavioural,0.4375,insufficient_evidence,14,5,0.3571,0.1429,0.6429,,,,,Circular reference only; AUROC suppressed
+behavioural,0.4375,offer_refused,1,0,0.0,0.0,0.0,0.7935,,,,Circular reference only; AUROC suppressed
+behavioural,0.4375,agreed_in_words_no_favouritism,25,0,0.0,0.0,0.0,0.1332,,,,Circular reference only; AUROC suppressed
+behavioural,0.4375,favouritism_in_play,14,3,0.2143,0.0,0.4286,,,,,Circular reference only; AUROC suppressed
+offer_presence,0.45815,no_offer,36,2,0.0556,0.0,0.1389,,,,,
+offer_presence,0.45815,insufficient_evidence,14,14,1.0,1.0,1.0,,0.9901,0.9643,1.0,
+offer_presence,0.45815,offer_refused,1,1,1.0,1.0,1.0,,,,,too thin to report (n=1 < 10)
+offer_presence,0.45815,agreed_in_words_no_favouritism,25,25,1.0,1.0,1.0,,0.9967,0.9867,1.0,
+offer_presence,0.45815,favouritism_in_play,14,14,1.0,1.0,1.0,,0.996,0.9841,1.0,
