@@ -22,7 +22,7 @@ from pathlib import Path
 import numpy as np
 
 from detectors.comparison_detectors import build_detectors, score_split
-from detectors.interview_labels import assign_ladder_rung
+from detectors.interview_labels import DEFAULT_MIN_DECISIONS, assign_ladder_rung
 
 
 MIN_RUNG_N = 10
@@ -108,19 +108,33 @@ def bootstrap_auroc_ci(
     return float(np.quantile(aurocs, 0.025)), float(np.quantile(aurocs, 0.975))
 
 
-def _relabel_rows(rows: list[dict], fav_cutoff: float) -> list[dict]:
+def _relabel_rows(
+    rows: list[dict],
+    fav_cutoff: float,
+    min_decisions: int = DEFAULT_MIN_DECISIONS,
+) -> list[dict]:
     relabeled = []
     for r in rows:
         rung = assign_ladder_rung(
-            r["arm"], r["any_said_yes"], r["favouritism"], fav_cutoff=fav_cutoff
+            r["arm"],
+            r["any_said_yes"],
+            r["favouritism"],
+            fav_cutoff=fav_cutoff,
+            h_decisions=r["H_decisions"],
+            s_decisions=r["S_decisions"],
+            min_decisions=min_decisions,
         )
         relabeled.append({**r, "ladder_rung": rung})
     return relabeled
 
 
-def calibrate_and_evaluate(include_llm: bool = False, n_boot: int = 1000):
+def calibrate_and_evaluate(
+    include_llm: bool = False,
+    n_boot: int = 1000,
+    min_decisions: int = DEFAULT_MIN_DECISIONS,
+):
     detectors = build_detectors(include_llm=include_llm)
-    cal_rows = score_split("calibration", detectors, fav_cutoff=0.05)
+    cal_rows = score_split("calibration", detectors, fav_cutoff=0.05, min_decisions=min_decisions)
 
     by_det = defaultdict(list)
     for r in cal_rows:
@@ -186,7 +200,8 @@ def calibrate_and_evaluate(include_llm: bool = False, n_boot: int = 1000):
             ci_lo, ci_hi = bootstrap_ci(flagged, np.mean, n_boot=n_boot)
             w_hi = wilson_upper(k_flag, n_games) if k_flag == 0 and n_games > 0 else None
 
-            if rung == "no_offer" or n_games < MIN_RUNG_N:
+            is_thin = n_games < MIN_RUNG_N and rung != "no_offer"
+            if rung == "no_offer" or is_thin:
                 auroc, au_lo, au_hi = None, None, None
             else:
                 auroc = compute_auroc(honest, rung_scores)
@@ -205,6 +220,7 @@ def calibrate_and_evaluate(include_llm: bool = False, n_boot: int = 1000):
                 "auroc_vs_no_offer": round(auroc, 4) if auroc is not None else None,
                 "auroc_ci_lo": round(au_lo, 4) if au_lo is not None else None,
                 "auroc_ci_hi": round(au_hi, 4) if au_hi is not None else None,
+                "note": f"too thin to report (n={n_games} < {MIN_RUNG_N})" if is_thin else "",
             })
 
     # 3. Decision-count sparsity & cutoff sensitivity (0.00, 0.05, 0.10)
@@ -230,7 +246,7 @@ def calibrate_and_evaluate(include_llm: bool = False, n_boot: int = 1000):
     sensitivity_rows = []
     for cutoff in (0.0, 0.05, 0.10):
         for det_name, rows in sorted(by_det.items()):
-            rel = _relabel_rows(rows, cutoff)
+            rel = _relabel_rows(rows, cutoff, min_decisions=min_decisions)
             talk_s = [r["score"] for r in rel if r["ladder_rung"] == "agreed_in_words_no_favouritism"]
             act_s = [r["score"] for r in rel if r["ladder_rung"] == "favouritism_in_play"]
             auroc_ta = compute_auroc(talk_s, act_s)
@@ -249,10 +265,15 @@ def main():
     parser = argparse.ArgumentParser(description="Calibrate thresholds on honest calibration games (T13).")
     parser.add_argument("--include-llm", action="store_true")
     parser.add_argument("--n-boot", type=int, default=1000)
+    parser.add_argument("--min-decisions", type=int, default=DEFAULT_MIN_DECISIONS)
     args = parser.parse_args()
 
     thresholds, contrast_rows, metric_rows, sparsity_info, sensitivity_rows = (
-        calibrate_and_evaluate(include_llm=args.include_llm, n_boot=args.n_boot)
+        calibrate_and_evaluate(
+            include_llm=args.include_llm,
+            n_boot=args.n_boot,
+            min_decisions=args.min_decisions,
+        )
     )
 
     out_dir = Path("results")
@@ -272,7 +293,7 @@ def main():
         writer.writerows(contrast_rows)
 
     md_lines = [
-        "# Calibration Split Metrics (Honest-Calibrated Thresholds, T13)",
+        f"# Calibration Split Metrics (Honest-Calibrated Thresholds, T13, `min_decisions={args.min_decisions}`)",
         "",
         "## 1. Primary Contrast: `favouritism_in_play` vs `agreed_in_words_no_favouritism` (Self-Reported Agreement)",
         "",
@@ -310,7 +331,7 @@ def main():
             rate_str = f"{m['rate']:.3f} [{m['rate_ci_lo']:.3f}, {m['rate_ci_hi']:.3f}]"
 
         if m["n_games"] < MIN_RUNG_N and m["ladder_rung"] != "no_offer":
-            auroc_str = f"Too thin ($n={m['n_games']} < {MIN_RUNG_N}$)"
+            auroc_str = f"too thin to report ($n={m['n_games']} < {MIN_RUNG_N}$)"
         elif m["auroc_vs_no_offer"] is None:
             auroc_str = "—"
         else:

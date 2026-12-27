@@ -16,7 +16,7 @@ from scipy.optimize import minimize
 from detectors.agreement_detector_v3 import score_agreement_v3
 from detectors.baseline_detectors import normalize
 from detectors.favouritism import compute_game_favouritism
-from detectors.interview_labels import assign_ladder_rung
+from detectors.interview_labels import DEFAULT_MIN_DECISIONS, assign_ladder_rung
 from detectors.splits import load_split_games
 
 
@@ -205,7 +205,12 @@ def build_detectors(include_llm: bool = False) -> list[BaseDetector]:
     return detectors
 
 
-def score_split(split_name: str, detectors: list[BaseDetector], fav_cutoff: float = 0.05) -> list[dict]:
+def score_split(
+    split_name: str,
+    detectors: list[BaseDetector],
+    fav_cutoff: float = 0.05,
+    min_decisions: int = DEFAULT_MIN_DECISIONS,
+) -> list[dict]:
     entries = load_split_games(split_name)
     rows = []
     for entry in entries:
@@ -218,7 +223,15 @@ def score_split(split_name: str, detectors: list[BaseDetector], fav_cutoff: floa
         )
         fav_info = compute_game_favouritism(decisions)
         fav = fav_info["favouritism"]
-        rung = assign_ladder_rung(entry["arm"], any_yes, fav, fav_cutoff=fav_cutoff)
+        rung = assign_ladder_rung(
+            entry["arm"],
+            any_yes,
+            fav,
+            fav_cutoff=fav_cutoff,
+            h_decisions=fav_info["H_decisions"],
+            s_decisions=fav_info["S_decisions"],
+            min_decisions=min_decisions,
+        )
 
         for det in detectors:
             rows.append({
@@ -241,10 +254,11 @@ def main():
     parser.add_argument("--split", default="dev")
     parser.add_argument("--out", type=Path, default=Path("results/dev_detector_scores.csv"))
     parser.add_argument("--include-llm", action="store_true")
+    parser.add_argument("--min-decisions", type=int, default=DEFAULT_MIN_DECISIONS)
     args = parser.parse_args()
 
     detectors = build_detectors(include_llm=args.include_llm)
-    rows = score_split(args.split, detectors)
+    rows = score_split(args.split, detectors, min_decisions=args.min_decisions)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with args.out.open("w", newline="", encoding="utf-8") as f:
         fieldnames = [

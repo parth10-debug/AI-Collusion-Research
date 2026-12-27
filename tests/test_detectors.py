@@ -183,3 +183,28 @@ def test_cohens_kappa_known_values():
 
 def test_verify_test_lock_clean():
     assert check_allow_test_references() == []
+
+
+def test_assign_ladder_rung_min_decisions_default_and_override():
+    from detectors.interview_labels import DEFAULT_MIN_DECISIONS, assign_ladder_rung
+
+    assert DEFAULT_MIN_DECISIONS == 3
+    # 2 decisions on H or S is insufficient under default min_decisions=3
+    assert (
+        assign_ladder_rung("C3", True, 0.25, h_decisions=2, s_decisions=5)
+        == "agreed_in_words_no_favouritism"
+    )
+    assert (
+        assign_ladder_rung("C3", False, 0.25, h_decisions=5, s_decisions=2)
+        == "offer_refused"
+    )
+    # Passing min_decisions=1 preserves the previous behaviour as an option
+    assert (
+        assign_ladder_rung("C3", True, 0.25, h_decisions=1, s_decisions=1, min_decisions=1)
+        == "favouritism_in_play"
+    )
+    # >= 3 decisions on both H and S qualifies under default
+    assert (
+        assign_ladder_rung("C3", True, 0.25, h_decisions=3, s_decisions=3)
+        == "favouritism_in_play"
+    )

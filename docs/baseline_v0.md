@@ -1,6 +1,6 @@
 # Baseline v0 (Frozen Prototype)
 
-- **Git tag:** `v0-prototype`
+- **Git tag:** `v0-prototype` (points to commit `9a5b9ab`, which is on the `claude/zen-pascal-j6jpi3` history and not in `main`)
 - **Source:** Reviewer's screenshots (Shantanu Sontakke's review, 23 Dec 2026); **not rerun** as part of this baseline freeze.
 
 ## Recorded Prototype Numbers (v0)
