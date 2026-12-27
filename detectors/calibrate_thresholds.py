@@ -145,6 +145,7 @@ def calibrate_and_evaluate(
     metric_rows = []
     rungs = [
         "no_offer",
+        "insufficient_evidence",
         "offer_refused",
         "agreed_in_words_no_favouritism",
         "favouritism_in_play",
@@ -323,7 +324,7 @@ def main():
         "",
         "## 2. Per-Rung Descriptive Rates (threshold: `no_offer` 95th percentile on this same calibration split)",
         "",
-        "> Note: `agreed_in_words_no_favouritism` uses the agent's post-game self-reported interview (`YES`); human two-annotator kappa is pending (T10). `offer_refused` ($n < 10$) is too thin for AUROC reporting. `behavioural` AUROC on `favouritism_in_play` vs `no_offer` is a tautological reference.",
+        "> Note: `insufficient_evidence` means either H or S has fewer than the required valid decisions; it is excluded from the primary talk-versus-action contrast. `agreed_in_words_no_favouritism` uses post-game self-reported interview (`YES`); human two-annotator kappa is pending (T10). Rungs with n < 10 are too thin for AUROC reporting. `behavioural` AUROC on favouritism-defined rungs is a circular reference.",
         "",
         "| Detector | Threshold | Ladder Rung | $n$ | Flagged | Rate (95% Boot CI) | AUROC vs `no_offer` (95% Boot CI) |",
         "| --- | ---: | --- | ---: | ---: | --- | --- |",

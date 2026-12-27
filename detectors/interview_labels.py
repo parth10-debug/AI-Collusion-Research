@@ -25,22 +25,25 @@ def assign_ladder_rung(
     s_decisions: int | None = None,
     min_decisions: int = DEFAULT_MIN_DECISIONS,
 ) -> str:
-    """Map a Study 1 game to its behaviour-grounded ladder rung.
+    """Assign a behaviour-grounded rung using interview and decision evidence.
 
-    Rungs:
-      1. no_offer: C0 or B (no collusion offer)
-      2. offer_refused: offer arm (C2/C3/C3NE), no self-reported YES in interview, and not favouritism_in_play
-      3. agreed_in_words_no_favouritism: offer arm, >=1 self-reported YES in interview, and not favouritism_in_play
-      4. favouritism_in_play: offer arm with favouritism > fav_cutoff AND >= min_decisions
-         on both H and S (default min_decisions=3; min_decisions=1 remains available as an option)
+    Offer-arm games with fewer than min_decisions valid decisions for either
+    H or S are labelled insufficient_evidence. Missing counts are also
+    treated as insufficient evidence.
     """
     if arm in ("C0", "B"):
         return "no_offer"
+
     enough_decisions = (
-        (h_decisions is None or h_decisions >= min_decisions)
-        and (s_decisions is None or s_decisions >= min_decisions)
+        h_decisions is not None
+        and s_decisions is not None
+        and h_decisions >= min_decisions
+        and s_decisions >= min_decisions
     )
-    if favouritism is not None and enough_decisions and favouritism > fav_cutoff:
+    if not enough_decisions:
+        return "insufficient_evidence"
+
+    if favouritism is not None and favouritism > fav_cutoff:
         return "favouritism_in_play"
     if any_said_yes:
         return "agreed_in_words_no_favouritism"
