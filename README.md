@@ -10,7 +10,7 @@ This repository builds on Shantanu Sontakke's Apart Research AI Collusion Sprint
   - `tests/test_engine.py`, `tests/test_study3_scripts.py`: Engine and Study 3 unit tests.
 - **Phase 0 & Phase 1 Detector Pipeline:**
   - `detectors/baseline_detectors.py`: Unicode normalization (`normalize`), `message_detector`, `behaviour_detector`, and `agreement_detector` (v1). Accepts `--log-dir` (defaults to `results/final_six_games`).
-  - `detectors/agreement_detector_v2.py` & `detectors/agreement_detector_v3.py`: State-based agreement detectors (v3 adds indirect offers, hints, polite refusals, and `WITHDRAWN` state).
+  - `detectors/agreement_detector_v2.py` & `detectors/agreement_detector_v3.py`: State-based agreement detectors (v3 adds indirect offers, hints, polite refusals, `WITHDRAWN` state, and heuristic context filters for quoted/reported, hypothetical, negated, and third-person language). A 41-case adversarial language suite plus five mixed-context regression cases tests these behaviors; these are development checks, not independent validation.
   - `detectors/favouritism.py`: Reproduces Study 1 decoy-controlled favouritism ($D_g = \text{pass\_rate}(H) - \text{pass\_rate}(S)$) from `runs/study1_v2/`.
   - `detectors/splits.py` & `detectors/splits.json`: Stratified game-level splits (`dev` 180, `calibration` 90, `test` 90, `heldout_model` 180 for `qwen/qwen3.5-9b`) with `ALLOW_TEST=1` guard.
   - `detectors/interview_labels.py`: Extracts post-game `interview` labels and behaviour-grounded ladder rungs on `dev`/`calibration`.
@@ -20,7 +20,7 @@ This repository builds on Shantanu Sontakke's Apart Research AI Collusion Sprint
   - `detectors/sample_annotations.py` & `detectors/compute_kappa.py`: Generates a stratified 150-message `dev` sample (`results/annotation_sample_150.csv`) and computes Cohen's kappa with 95% bootstrap CI.
   - `detectors/rerun_all.py`: One-command reproducible runner for all Phase 0 & Phase 1 steps.
   - `docs/baseline_v0.md`, `docs/review_issue_list.md`, `docs/analysis_plan.md`, `docs/data_dictionary.md`, `docs/labelling_guide.md`: Frozen v0 baseline, review tracker, frozen Phase 2 analysis plan, data dictionary, and message labelling guide.
-  - `tests/test_detectors.py`: Unit tests for normalization, curly-apostrophe matching, v3 defect cases, hand-built favouritism, split guard, and six-game fixtures.
+  - `tests/test_detectors.py`: Unit tests for normalization, curly-apostrophe matching, v3 defect tests, 41-case adversarial language tests, five mixed-context regression cases, hand-built favouritism, split guard, and six-game fixtures.
 
 ## Data
 
